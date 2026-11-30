@@ -1,28 +1,21 @@
 # Astraforge: Riftbound
 
-A single-player browser game. The project runs from static HTML, CSS and JavaScript in `dist/`. No package install, build step, environment variables, or API keys are required to play locally.
+A single-player browser game. The intended project layout is static HTML, CSS and JavaScript in `dist/`. No package install, build step, environment variables, or API keys are required to play locally.
 
 ## Run locally
 
-From the repository root, run:
+Once the complete source is present, run:
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8000/ for the Arena, then use the navigation for Relic Vault, Training, and Save Transfer. Saves are stored per browser origin; use Save Transfer to move progress between origins.
+Open http://127.0.0.1:8000/ for the Arena, then use the navigation for Relic Vault, Training, and Save Transfer.
 
-## Deploy to staging
+## Deployment
 
-Use an authenticated Vercel CLI account with access to the existing `team-7-370d / astraforge-riftbound` project:
+The existing Vercel project is `team-7-370d / astraforge-riftbound`. Use an authenticated Vercel CLI account to link and deploy to staging. Production publishing is a separate approval step.
 
-```sh
-vercel link --scope team-7-370d --project astraforge-riftbound
-vercel deploy --scope team-7-370d --target=staging
-```
+## Import status
 
-Production publishing remains a separate approval step. See `dist/assets-and-licenses.txt` for the asset inventory and `dist/release-progress.json` for checklist evidence.
-
-## Source provenance
-
-Imported from the READY staging source deployment `dpl_CU8L5KmxJhCwGSus6g7vmYTN85ia` on 2026-11-30. Source files were read back from Vercel and committed to this repository; the import does not change any Vercel deployment or production alias.
+This repository was initialized on 2026-11-30. The source package is available from the Astraforge Vercel staging deployment `dpl_CU8L5KmxJhCwGSus6g7vmYTN85ia` and the saved source archive. The GitHub connector returned truncated contents for larger source files, so the full application source has **not** been pushed yet. No Vercel deployment or production alias was changed by this repository setup.
